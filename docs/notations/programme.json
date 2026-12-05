@@ -135,8 +135,8 @@
   "title": "\"DMN\" | Installation",
   "start": "2026-08-01",
   "end": "2026-08-02",
-  "venue": "Hayfilm",
-  "desc": "HAYFILM | STAIRS\n\nby Anna Esaian",
+  "venue": "Club Venue",
+  "desc": "CLUB VENUE | STAIRS\n\nby Anna Esaian",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/7351a8c3-f521-4d1b-aebd-f72ace76d240/37c75af5-8eb5-49ba-b5ee-7ebeccafdc4f.png",
   "artists": [
    "Anna Esaian"
@@ -152,7 +152,7 @@
   "start": "2026-08-01",
   "end": "2026-08-02T23:00:00",
   "venue": "",
-  "desc": "Access the full two-day annual interdisciplinary festival across all three venues, featuring concerts, installations, performances, and multimedia projects by 111 local and international artists created during the two-week Notations Laboratory. \n\nThe festival culminates in performances by international headliners Brandt Brauer Frick and local artists.\n\n111 artists | 2 days | 3 venues\n\nThe State Philharmonia\nNational Gallery of Armenia\nHayfilm",
+  "desc": "Access the full two-day annual interdisciplinary festival across all three venues, featuring concerts, installations, performances, and multimedia projects by 111 local and international artists created during the two-week Notations Laboratory. \n\nThe festival culminates in performances by international headliners Brandt Brauer Frick and local artists.\n\n111 artists | 2 days | 3 venues\n\nThe State Philharmonia\nNational Gallery of Armenia\nClub Venue",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/29d51e3e-604e-49ec-b751-cc7afd60bdbf/b2297282-8578-4dc9-8e0b-ce3b72e20359.jpg",
   "artists": [],
   "curators": [],
@@ -165,8 +165,8 @@
   "title": "algovrithm | Installation",
   "start": "2026-08-01",
   "end": "2026-08-01",
-  "venue": "Hayfilm",
-  "desc": "HAYFILM | PROJECTOR ROOM\n\nby Emilya Nikoghosyan",
+  "venue": "Club Venue",
+  "desc": "CLUB VENUE | PROJECTOR ROOM\n\nby Emilya Nikoghosyan",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/40d0c3c9-35d9-41b1-999d-5015b41b4016/3c4d6eab-626e-414d-b582-1d243020bbf5.png",
   "artists": [
    "Emilya Nikoghosyan"
@@ -871,10 +871,10 @@
  },
  {
   "id": "ad1b5b54-b40e-4602-9d87-b112daee62a7",
-  "title": "Hayfilm | BAK",
+  "title": "Club Venue | BAK",
   "start": "2026-08-01T20:00:00",
   "end": "2026-08-02T06:00:00",
-  "venue": "Hayfilm",
+  "venue": "Club Venue",
   "desc": "united flo | Showcase\nLyalin\nGoshas\nNotations Projects\n\nEJE x Dig Store | Showcase\ni96y\nDensel\nyakyakyak",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/ad1b5b54-b40e-4602-9d87-b112daee62a7/71bbf1b4-3bc1-42e0-9ff6-ae2f86a0478d.png",
   "artists": [
@@ -884,17 +884,17 @@
    "yakyakyak"
   ],
   "curators": [],
-  "work": "Hayfilm",
+  "work": "Club Venue",
   "form": "BAK",
   "room": ""
  },
  {
   "id": "788ffa70-5129-48ad-9505-f448576b373c",
-  "title": "Hayfilm | BAR",
+  "title": "Club Venue | BAR",
   "start": "2026-08-01T20:00:00",
   "end": "2026-08-02T06:00:00",
-  "venue": "Hayfilm",
-  "desc": "20:00 – 02:00: DJ sets\nKariné x Echoes in dust\nFreddie Fiasco\ndream0psis\nLis\n\n02:00 – 06:00:\nMOCT Showcase\nTaronX\nKaren Shahbazyan\nIcechain",
+  "venue": "Club Venue",
+  "desc": "20:00 – 02:00: DJ sets\nKariné x Echoes in dust\nFreddie Fiasco\ndream0psis\nLis\n\n02:00 – 06:00:\nProduction Crew Showcase\nTaronX\nKaren Shahbazyan\nIcechain",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/788ffa70-5129-48ad-9505-f448576b373c/21e21b04-f507-4c53-a18f-b644e559a661.png",
   "artists": [
    "Kariné",
@@ -906,16 +906,16 @@
    "Icechain"
   ],
   "curators": [],
-  "work": "Hayfilm",
+  "work": "Club Venue",
   "form": "BAR",
   "room": ""
  },
  {
   "id": "762374bd-1016-4ec9-868d-7bc09f42615b",
-  "title": "Hayfilm | MAIN",
+  "title": "Club Venue | MAIN",
   "start": "2026-08-01T20:00:00",
   "end": "2026-08-02T06:00:00",
-  "venue": "Hayfilm",
+  "venue": "Club Venue",
   "desc": "20:00: doors open\n20:30 – 22:00: visuals\n\n22:00 – 23:00: Human Sequence curated by Arman Peshtmaljyan and Shahen Khandkaryan (Shhau)\n\n23:00 – 23:30: Hogh Arthun\n\n00:00 – 01:00: Brandt Brauer Frick LIVE\n\n01:00 – 02:30: Shahen Khandkaryan (Shhau), Arman Pesshtmaljyan, Messrop Sarkisyan, Artyom Manukyan, Aram Hovhannisyan\n\n02:30 – 06:00: AMBIENT NIGHT LIVE",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/762374bd-1016-4ec9-868d-7bc09f42615b/0a3c805e-7698-4d8e-9de8-f05d438c5b08.png",
   "artists": [
@@ -925,16 +925,16 @@
    "Aram Hovhannisyan"
   ],
   "curators": [],
-  "work": "Hayfilm",
+  "work": "Club Venue",
   "form": "MAIN",
   "room": ""
  },
  {
   "id": "e72723f2-57ec-47e1-b27a-f69001d6023b",
-  "title": "Hayfilm | RED BAR",
+  "title": "Club Venue | RED BAR",
   "start": "2026-08-01T20:00:00",
   "end": "2026-08-02T06:00:00",
-  "venue": "Hayfilm",
+  "venue": "Club Venue",
   "desc": "varpet | Showcase\n\nAreg Siravyan\nEnoTiko\nKillnf\nVeraaa x Lush\n\nvinyl session\nFernando Damon\nArmen Yesayants\nSasha Lenivec\nAshot Snkhchyan",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/e72723f2-57ec-47e1-b27a-f69001d6023b/4c9ecfe0-a678-4e3a-bcb0-3a88d6a5d758.png",
   "artists": [
@@ -949,16 +949,16 @@
    "Ashot Snkhchyan"
   ],
   "curators": [],
-  "work": "Hayfilm",
+  "work": "Club Venue",
   "form": "RED BAR",
   "room": ""
  },
  {
   "id": "95e12ca1-0f3a-4f55-8f1f-d4eb6015b7f8",
-  "title": "Hayfilm | STUDIO",
+  "title": "Club Venue | STUDIO",
   "start": "2026-08-01T20:00:00",
   "end": "2026-08-02T06:00:00",
-  "venue": "Hayfilm",
+  "venue": "Club Venue",
   "desc": "20:30 – 01:00: INDIE ARTISTS SHOWCASE\nHosk / Sasha Sans / veiila \nMourad Hajjaji / Ed Berens / Lousnelius / Marine Manasian / Eduard Peshtmaljyan\n\n01:00 – 02:00: Stackedplot LIVE \"Metronome works\"\n\n02:00 – 03:00: Electric Toys Orchestra\n\n03:00 – 06:00: CYBER FOLK",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/95e12ca1-0f3a-4f55-8f1f-d4eb6015b7f8/b7999ace-bfbd-42a7-ba92-8ffef9891a4d.png",
   "artists": [
@@ -972,7 +972,7 @@
    "Eduard Peshtmaljyan"
   ],
   "curators": [],
-  "work": "Hayfilm",
+  "work": "Club Venue",
   "form": "STUDIO",
   "room": ""
  },
@@ -981,7 +981,7 @@
   "title": "Ritual of touch | Installation & Performance",
   "start": "2026-08-01T20:00:00",
   "end": "",
-  "venue": "Hayfilm",
+  "venue": "Club Venue",
   "desc": "Yulia Nemova, Matteo Cenerini, Tatiana Iaksina",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/6295681e-eed6-44ea-920e-97d979c65291/981669fa-9bb1-47cc-b777-9af2c20ff9fc.png",
   "artists": [
@@ -999,8 +999,8 @@
   "title": "techno trance",
   "start": "2026-08-01T20:30:00",
   "end": "2026-08-01",
-  "venue": "Hayfilm",
-  "desc": "HAYFILM | BAK\n\nA participatory performance, based on a techno dance, that invites you to go through different stages of body and mind conditions.\n\ncurated Tanya Chizhikova",
+  "venue": "Club Venue",
+  "desc": "CLUB VENUE | BAK\n\nA participatory performance, based on a techno dance, that invites you to go through different stages of body and mind conditions.\n\ncurated Tanya Chizhikova",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/215e56a2-2f40-4551-8e65-9e175c5b6413/faf7659d-4b19-474c-9f2b-af09ac72d994.png",
   "artists": [],
   "curators": [
@@ -1015,8 +1015,8 @@
   "title": "Brandt Brauer Frick",
   "start": "2026-08-01T23:50:00",
   "end": "2026-08-02T01:00:00",
-  "venue": "Hayfilm",
-  "desc": "Hayfilm's pavilions transform into a multimedia ritual. An immersive audiovisual experience where lights and music evoke ancestral memory within the walls of the iconic cinema studios.",
+  "venue": "Club Venue",
+  "desc": "Club Venue's pavilions transform into a multimedia ritual. An immersive audiovisual experience where lights and music evoke ancestral memory within the walls of the iconic cinema studios.",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/7b32de09-eef9-4355-9a61-7c52cb6aa450/5996601f16fae68fabd2508fe02cecb3.mp4",
   "artists": [],
   "curators": [],
@@ -1084,8 +1084,8 @@
   "title": "Flesh of the Ritual | Performance",
   "start": "2026-08-02T01:00:00",
   "end": "2026-08-02T02:00:00",
-  "venue": "Hayfilm",
-  "desc": "HAYFILM | PROJECTOR ROOM\n\nby Tigran Gevorkian",
+  "venue": "Club Venue",
+  "desc": "CLUB VENUE | PROJECTOR ROOM\n\nby Tigran Gevorkian",
   "image": "https://esora.app/img/unsafe/1200x0/filters:no_upscale():format(jpeg)/events/8bb11145-a29a-4756-9eab-633804d77cdf/2938eaa0-c3a2-4772-bf51-39430b44debf.png",
   "artists": [
    "Tigran Gevorkian"

@@ -12,6 +12,12 @@ that follows from it.
 | [`programme.json`](programme.json) | the machine-readable twin; **this is the build input** |
 | [`PLATFORM.md`](PLATFORM.md) | what di.iiii can already carry, and where it is fragile |
 
+This repo is public, so private names (a venue, a production) appear as neutral labels
+("Club Venue", "Production Crew").
+A build for the real event sets `NOTATIONS_NAMES=<private JSON {label: name}>`; the build
+scripts read the programme through `scripts/programme-names.mjs`, which puts the names back
+before ids are made. Unset, the neutral labels are built as they are.
+
 The chat reading lives in the private ops repo (`br_id_ge-ops/notations/`) — it is
 other people's conversation and does not belong in a public repo.
 
@@ -24,7 +30,7 @@ and the remote 100 Winds players.
 ## The numbers
 
 - **76 programme entries** — 57 distinct works, 8 free opening-week events,
-  5 Hayfilm room programmes, the festival pass entry.
+  5 Club Venue room programmes, the festival pass entry.
 - **186 named people** in the credits, of which ~110 are Notations project artists;
   the rest are club-night act names and first-name-only credits (Kat, Roma, Syuz,
   Tsolak, Ann, Hooman…).

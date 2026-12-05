@@ -149,17 +149,17 @@ rooms carry Armenian names (transliterated on the programme). This is the spatia
 
 - **“Hearing Differently” lecture by Iliya Denisenko** — `2026-07-23 20:00`
 
-## Hayfilm
+## Club Venue
 
 ### —
 
 - **"DMN"** — `2026-08-01` · Anna Esaian
 - **algovrithm** — `2026-08-01` · Emilya Nikoghosyan
-- **Hayfilm** — `2026-08-01 20:00` · Lyalin, Goshas, Densel, yakyakyak
-- **Hayfilm** — `2026-08-01 20:00` · Kariné, Freddie Fiasco, dreamy0psis, Lis, TaronX, Karen Shahbazyan…
-- **Hayfilm** — `2026-08-01 20:00` · Arman Peshtmaljyan, Mesrop Sarkisyan, Artyom Manukyan, Aram Hovhannisyan
-- **Hayfilm** — `2026-08-01 20:00` · Areg Siravyan, EnoTiko, Killnf, Veraaa, Lush, Fernando Damon…
-- **Hayfilm** — `2026-08-01 20:00` · Hosk, Sasha Sans, veiila, Mourad Hajjaji, Ed Berens, Lousnelius…
+- **Club Venue** — `2026-08-01 20:00` · Lyalin, Goshas, Densel, yakyakyak
+- **Club Venue** — `2026-08-01 20:00` · Kariné, Freddie Fiasco, dreamy0psis, Lis, TaronX, Karen Shahbazyan…
+- **Club Venue** — `2026-08-01 20:00` · Arman Peshtmaljyan, Mesrop Sarkisyan, Artyom Manukyan, Aram Hovhannisyan
+- **Club Venue** — `2026-08-01 20:00` · Areg Siravyan, EnoTiko, Killnf, Veraaa, Lush, Fernando Damon…
+- **Club Venue** — `2026-08-01 20:00` · Hosk, Sasha Sans, veiila, Mourad Hajjaji, Ed Berens, Lousnelius…
 - **Ritual of touch** — `2026-08-01 20:00` · Yulia Nemova, Matteo Cenerini, Tatiana Iaksina
 - **techno trance** — `2026-08-01 20:30`
 - **Brandt Brauer Frick** — `2026-08-01 23:50`
