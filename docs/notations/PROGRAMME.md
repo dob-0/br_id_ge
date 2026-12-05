@@ -4,7 +4,7 @@ Scraped 2026-08-04 from the official festival programme on esora (76 event pages
 This is the credit record hosq asked participants to check on 1 Aug. Machine-readable twin:
 [`programme.json`](programme.json).
 
-**76 programme entries** · lab Jul 20–31 · festival Aug 1–2 · State Philharmonia · National Gallery of Armenia · Hayfilm.
+**76 programme entries** · lab Jul 20–31 · festival Aug 1–2 · State Philharmonia · National Gallery of Armenia · Club Venue.
 
 
 ## 2026-07-23
@@ -65,7 +65,7 @@ This is the credit record hosq asked participants to check on 1 Aug. Machine-rea
 ## 2026-08-01
 
 ### "DMN" · _Installation_
-`2026-08-01 · Hayfilm`
+`2026-08-01 · Club Venue`
 
 **Artists:** Anna Esaian
 
@@ -73,7 +73,7 @@ This is the credit record hosq asked participants to check on 1 Aug. Machine-rea
 `2026-08-01`
 
 ### algovrithm · _Installation_
-`2026-08-01 · Hayfilm`
+`2026-08-01 · Club Venue`
 
 **Artists:** Emilya Nikoghosyan
 
@@ -268,43 +268,43 @@ This is the credit record hosq asked participants to check on 1 Aug. Machine-rea
 
 **Curated by:** Ben Wheeler, Zhanna Davtyan
 
-### Hayfilm · _BAK_
-`2026-08-01 20:00 · Hayfilm`
+### Club Venue · _BAK_
+`2026-08-01 20:00 · Club Venue`
 
 **Artists:** Lyalin, Goshas, Densel, yakyakyak
 
-### Hayfilm · _BAR_
-`2026-08-01 20:00 · Hayfilm`
+### Club Venue · _BAR_
+`2026-08-01 20:00 · Club Venue`
 
 **Artists:** Kariné, Freddie Fiasco, dreamy0psis, Lis, TaronX, Karen Shahbazyan, Icechain
 
-### Hayfilm · _MAIN_
-`2026-08-01 20:00 · Hayfilm`
+### Club Venue · _MAIN_
+`2026-08-01 20:00 · Club Venue`
 
 **Artists:** Arman Peshtmaljyan, Mesrop Sarkisyan, Artyom Manukyan, Aram Hovhannisyan
 
-### Hayfilm · _RED BAR_
-`2026-08-01 20:00 · Hayfilm`
+### Club Venue · _RED BAR_
+`2026-08-01 20:00 · Club Venue`
 
 **Artists:** Areg Siravyan, EnoTiko, Killnf, Veraaa, Lush, Fernando Damon, Armen Yesayants, Sasha Lenivec, Ashot Snkhchyan
 
-### Hayfilm · _STUDIO_
-`2026-08-01 20:00 · Hayfilm`
+### Club Venue · _STUDIO_
+`2026-08-01 20:00 · Club Venue`
 
 **Artists:** Hosk, Sasha Sans, veiila, Mourad Hajjaji, Ed Berens, Lousnelius, Marine Manasian, Eduard Peshtmaljyan
 
 ### Ritual of touch · _Installation & Performance_
-`2026-08-01 20:00 · Hayfilm`
+`2026-08-01 20:00 · Club Venue`
 
 **Artists:** Yulia Nemova, Matteo Cenerini, Tatiana Iaksina
 
 ### techno trance
-`2026-08-01 20:30 · Hayfilm`
+`2026-08-01 20:30 · Club Venue`
 
 **Curated by:** Tanya Chizhikova
 
 ### Brandt Brauer Frick
-`2026-08-01 23:50 · Hayfilm`
+`2026-08-01 23:50 · Club Venue`
 
 
 ## 2026-08-02
@@ -325,7 +325,7 @@ This is the credit record hosq asked participants to check on 1 Aug. Machine-rea
 **Curated by:** Jeanne Kormina
 
 ### Flesh of the Ritual · _Performance_
-`2026-08-02 01:00 · Hayfilm`
+`2026-08-02 01:00 · Club Venue`
 
 **Artists:** Tigran Gevorkian
 

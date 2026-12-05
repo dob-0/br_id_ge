@@ -25,6 +25,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { readProgramme } from './programme-names.mjs'
 
 const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const PROGRAMME = path.join(ROOT_DIR, 'docs', 'notations', 'programme.json')
@@ -88,7 +89,7 @@ const fmtWhen = (e) => {
 const place = (e) => [e.venue, e.room].filter(Boolean).join(' · ')
 
 const load = async () => {
-  const raw = JSON.parse(await fs.readFile(PROGRAMME, 'utf8'))
+  const raw = await readProgramme(PROGRAMME)
   const seen = new Map()
   const entries = raw.map((e) => {
     const base = PREFIX + (slugify(e.work || e.title) || `work-${e.id.slice(0, 6)}`)

@@ -548,7 +548,7 @@ viewport, DPR 2.6, and 1440x800 DPR 2:
   dispersing. Also worth asking hosq for the *aritsts mapping & archive* data (Uliana
   Pyadushkina + Christian Ginosyan) and the zine.
 - Notations date conflict is **closed**: esora confirms lab Jul 20–31, festival Aug 1–2,
-  Philharmonia + National Gallery + Hayfilm, hosq as host.
+  Philharmonia + National Gallery + a club venue, hosq as host.
 - **New face shipped 2026-07-31 — paper & ink & chrome** (user brief: contemporary /
   brutalist / minimalist / metamodern): warm paper ground, hairline frame, mono HUD
   corners, ink letters, one live blue; the core is the piece's single Three.js
